@@ -1,1 +1,2 @@
-# Projekt-zaliczeniowy---Projektowanie-System-w-Informatycznycyh
+# Projekt zaliczeniowy - Projektowanie Systemów Informatycznycyh
+Projekt wykonany w grupie trzyosobowej: Patrycja Banach, Julia Duplicka, Paulina Gaweł.
